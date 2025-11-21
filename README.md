@@ -1,16 +1,18 @@
-# uts_pemmob
+# Ujian Tengah Semester Pemrograman Mobile 2
+- Mata Kuliah: Pemrograman Mobile 2
+  
+## Copyright
+Dikembangkan oleh:
+- Developer: Bagas Arya Putra  [Github](https://github.com/pnyabags)
 
-A new Flutter project.
+## Fitur
+- Melihat peta yang sudah disediakan oleh library flutter_map ✔️
+- Berisikan Informasi terkait fluttter_map ✔️
 
-## Getting Started
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
 
-This project is a starting point for a Flutter application.
+## Tampilan Aplikasi dan Demo Aplikasi
+- Google Dokumen: [Video](https://drive.google.com/file/d/1c9qM5uH8SgzaqEPG6x-ySYvY4zosFXMt/view?usp=sharing)
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Fakultas Industri Kreatif, Departemen Teknik Informatika,  
+Universitas Teknologi Bandung, 2025
