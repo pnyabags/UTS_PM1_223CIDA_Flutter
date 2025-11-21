@@ -1,23 +1,16 @@
-# Ujian Tengah Semester Pemrograman Mobile 2
-- Mata Kuliah: Pemrograman Mobile 2
-  
-## Copyright
-Dikembangkan oleh:
-- Developer: Bagas Arya Putra  [Github](https://github.com/pnyabags)
-  
-## Judul Studi Kasus
-Transformasi Manajemen Kasir dengan KasirinYUK
+# uts_pemmob
 
-## Penjelasan Studi Kasus
--
+A new Flutter project.
 
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
+## Getting Started
 
-## Fitur
-- ✔️
+This project is a starting point for a Flutter application.
 
-## Tampilan Aplikasi dan Demo Aplikasi
-- Google Dokumen: [GoogleDocs]()
+A few resources to get you started if this is your first Flutter project:
 
-Fakultas Industri Kreatif, Departemen Teknik Informatika,  
-Universitas Teknologi Bandung, 2025
+- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
+- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+
+For help getting started with Flutter development, view the
+[online documentation](https://docs.flutter.dev/), which offers tutorials,
+samples, guidance on mobile development, and a full API reference.
